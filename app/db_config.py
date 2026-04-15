@@ -9,9 +9,14 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Detect which database to use
-USE_RDS = os.getenv('DB_HOST') is not None
+USE_SUPABASE = os.getenv('USE_SUPABASE', 'false').lower() == 'true'
+if USE_SUPABASE:
+    
+    def get_db_connection():
+    if USE_RDS:
+else:
+    # Existing RDS/SQLite code unchanged
 
-if USE_RDS:
     # AWS RDS PostgreSQL
     import psycopg2
     from psycopg2 import sql

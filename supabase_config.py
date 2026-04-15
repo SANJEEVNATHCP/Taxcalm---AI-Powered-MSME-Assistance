@@ -1,0 +1,8 @@
+# Supabase Configuration - Secure Keys
+SUPABASE_URL = 'https://axsgritgcuqvwacdwrbx.supabase.co'
+SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF4c2dyaXRnY3VxdndhY2R3cmJ4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYyNTQzODcsImV4cCI6MjA5MTgzMDM4N30.nNgbG_sJydd-bHKhosFVPZfxslk_DBtK20TAcxsLZaY'
+SUPABASE_SERVICE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF4c2dyaXRnY3VxdndhY2R3cmJ4Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NjI1NDM4NywiZXhwIjoyMDkxODMwMzg3fQ.Rg_LERw_chB5uIycuWvn3Ia6VWXCSWJB_p9DDwxZMg0'
+
+print('✅ Supabase config loaded')
+print(f'URL: {SUPABASE_URL}')
+
